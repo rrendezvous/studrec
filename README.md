@@ -139,7 +139,11 @@ studrec/
 
 ## Screenshots
 
-Screenshots of the database, Postman tests, desktop view, and mobile view are included in the documentation PDF.
+![Student list](docs/01-home.webp)
+
+![After adding a record](docs/06-after-adding.webp)
+
+More screenshots, including the database, Postman tests and the mobile view, are in the documentation PDF.
 
 ## Documentation
 
@@ -154,3 +158,7 @@ Includes: ER diagram, API documentation, system architecture, database design ra
 ---
 
 *This project was developed for academic purposes as part of IT323 - Information Management, Midterm PIT.*
+
+## My role
+
+Primary contributor: the three-tier CRUD app, its search and filtering, the Express REST API and the MySQL database.
